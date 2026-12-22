@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow"><!-- vkládá nasadit.sh do přepnutí na oshpz.cz -->
+<!-- jen světlý vzhled – zákaz automatického ztmavení prohlížečem (tmavý režim některých telefonů jinak přebarví logo a barvy) -->
+<meta name="color-scheme" content="only light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'none'">
+<title>Návody ke Spojce – OSH Praha-západ</title>
+<link rel="stylesheet" href="_ds/modernist-b70630ca-c45c-4cbc-b3c7-10cd3a86c121/styles.css">
+<style>
+/* Návody pro sbory a okres (G3). Statická stránka – jde i do ostrého webu. Upravuje se přímo tady; po nové funkci doplnit návod. */
+body { margin:0; background:var(--color-bg); color:var(--color-text); }
+.obal { max-width:860px; margin:0 auto; padding:24px 16px 80px; }
+.hlava { border-bottom:2px solid var(--color-text); padding-bottom:16px; margin-bottom:24px; }
+h1 { font-size:clamp(28px,6vw,40px); margin:8px 0; line-height:1.1; }
+h2 { font-size:26px; margin:48px 0 12px; padding-top:12px; border-top:2px solid var(--color-text); }
+h3 { font-size:19px; margin:30px 0 8px; }
+p, li, td, th { font-size:16px; line-height:1.55; }
+ol, ul { padding-left:24px; } li { margin:4px 0; }
+a { color:var(--color-action); }
+.tip { border-left:4px solid var(--color-action); padding:6px 12px; background:var(--color-neutral-100); }
+.mala { font-size:14px; color:var(--color-neutral-700); }
+.tab { overflow-x:auto; }
+table { border-collapse:collapse; width:100%; }
+th, td { text-align:left; vertical-align:top; padding:8px 10px; border-bottom:1px solid var(--color-divider); }
+th { font-size:13px; text-transform:uppercase; letter-spacing:.04em; color:var(--color-neutral-700); border-bottom:2px solid var(--color-text); }
+nav.obsah { border:2px solid var(--color-text); padding:12px 16px; margin:0 0 8px; }
+nav.obsah ul { list-style:none; padding:0; margin:0; columns:2 260px; }
+nav.obsah li { margin:2px 0; font-size:15px; } nav.obsah li.u2 { font-weight:700; margin-top:8px; }
+b.cesta { white-space:nowrap; }
+
+figure.snimek { margin:16px 0 20px; border:2px solid var(--color-divider); background:#fff; }
+figure.snimek img { display:block; width:100%; height:auto; }
+figure.snimek figcaption { font-size:13.5px; color:var(--color-neutral-700); padding:8px 12px; border-top:2px solid var(--color-divider); background:var(--color-bg); }
+.dal { border:2px solid var(--color-text); padding:10px 14px; margin:14px 0 8px; }
+.dal > b { display:block; font-family:var(--font-heading); margin-bottom:2px; }
+.dal ul { margin:4px 0 0; } .dal li { margin:3px 0; }
+</style>
+<script src="spojka-nacitani.js" defer></script>
+</head>
+<body data-theme="sbor">
+<div class="obal">
+<header class="hlava">
+<div class="mala"><a href="index.html">← Web OSH Praha-západ</a> · <a href="Aplikace%20OSH.dc.html">Otevřít Spojku</a></div>
+<h1>Návody ke Spojce</h1>
+<p class="mala">Co sbory a okres v aplikaci zařídí a jak · obrázky jsou z ukázkových dat (smyšlený SDH Ukázkov) · aktualizováno 26. 11. 2026 · dotazy a chyby na <a href="mailto:spravci@oshpz.cz">spravci@oshpz.cz</a></p>
+</header>
+
+<nav class="obsah" aria-label="Obsah"><ul>
+<li class="u2"><a href="#zaklad">Základy</a></li>
+<li><a href="#prihlaseni">Přihlášení</a></li>
+<li><a href="#plocha">Spojka na ploše telefonu</a></li>
+<li><a href="#orientace">Přehled, zvonek, telefon</a></li>
+<li><a href="#nacitani">Načítání a výpadek spojení</a></li>
+<li><a href="#chyba">Nahlásit chybu</a></li>
+<li><a href="#kdo-schvaluje">Kdo co schvaluje</a></li>
+<li class="u2"><a href="#sbory">Pro sbory</a></li>
+<li><a href="#sb-kalendar">Kalendář a dokumenty</a></li>
+<li><a href="#sb-mujsbor">Můj sbor – lidé a údaje</a></li>
+<li><a href="#sb-akce">Žádost o pořádání akce</a></li>
+<li><a href="#sb-vybaveni">Zapůjčení vybavení</a></li>
+<li><a href="#sb-souteze">Soutěže</a></li>
+<li><a href="#sb-soupiska">Soupiska družstva</a></li>
+<li><a href="#sb-poradani">Pořádání vlastní soutěže</a></li>
+<li><a href="#sb-clenove">Noví členové</a></li>
+<li><a href="#sb-prestupy">Přestupy</a></li>
+<li><a href="#sb-seznam">Lidé sboru</a></li>
+<li><a href="#sb-skoleni">Školení a kvalifikace</a></li>
+<li class="u2"><a href="#vv">Pro členy VV</a></li>
+<li><a href="#vv-hlasovani">Hlasování per rollam</a></li>
+<li><a href="#vv-zalozit">Založení jednání</a></li>
+<li><a href="#vv-zasedani">Zasedání a historie</a></li>
+<li class="u2"><a href="#okres">Pro okres</a></li>
+<li><a href="#ok-zadosti">Žádosti sborů (Akce)</a></li>
+<li><a href="#ok-kalendar">Kalendář (Termíny)</a></li>
+<li><a href="#ok-dokumenty">Dokumenty</a></li>
+<li><a href="#ok-prispevky">Příspěvky na web</a></li>
+<li><a href="#ok-sbory">Změny a kontakty sborů</a></li>
+<li><a href="#ok-prihlasky">Přihlášky a přestupy</a></li>
+<li><a href="#ok-souteze">Soutěže</a></li>
+<li><a href="#ok-skoleni">Školení a kvalifikace</a></li>
+<li><a href="#ok-majetek">Majetek a vybavení</a></li>
+<li><a href="#ok-sprava">Správce</a></li>
+</ul></nav>
+
+<h2 id="zaklad">Základy</h2>
+<p><b>Spojka</b> je aplikace OSH Praha-západ – jedno místo pro sbory a okresní sdružení: žádosti, vybavení, soutěže, přihlášky členů, přestupy, dokumenty a kalendář. Funguje v prohlížeči na počítači i v telefonu, nic se neinstaluje. Co okres zveřejní, se samo objeví na webu okresu.</p>
+
+<h3 id="prihlaseni">Přihlášení</h3>
+<ol>
+<li>Otevřete <a href="Aplikace%20OSH.dc.html">Spojku</a> a napište svůj e-mail.</li>
+<li>Na e-mail přijde šestimístný kód (platí 10 minut). Opište ho do aplikace. Heslo nepotřebujete.</li>
+<li>Kód nepřišel? Podívejte se do spamu a zkuste <b>Poslat kód znovu</b>. Když nepřijde ani pak, tuhle adresu u vašeho sboru nemáme – přihlásit se může jen ten, koho sbor nahlásil jako kontakt. Zeptejte se starosty sboru, nebo napište na spravci@oshpz.cz.</li>
+<li>Přihlášení vydrží 30 dní (u rolí, které zveřejňují na web, 7 dní). Pak se přihlásíte znovu stejně.</li>
+</ol>
+<figure class="snimek"><a href="assets/navody/prihlaseni.jpg" target="_blank" rel="noopener"><img src="assets/navody/prihlaseni.jpg" alt="Přihlašovací obrazovka aplikace: pole E-mail a tlačítko Poslat kód" loading="lazy"></a><figcaption>Přihlášení – napíšete e-mail, kliknete na Poslat kód a opíšete kód z e-mailu.</figcaption></figure>
+<div class="dal"><b>Co bude dál</b><ul><li>Kód nepřišel? Podívejte se do nevyžádané pošty. Po 10 minutách si vyžádejte nový.</li><li>Po 5 chybných kódech je přihlášení na 15 minut zablokované.</li><li>Aplikace vás nepustí („e-mail nikde není“)? Napište kanceláři OSH, ať vás přidá ke sboru nebo do okresu.</li></ul></div>
+
+<p><b>Kdo se přihlásí za sbor:</b> lidé, které sbor nahlásil okresu ve formuláři kontaktů (starosta, velitel, jednatel, pokladník, vedoucí mladých hasičů…), a další členové skupiny sboru. Když vás aplikace nepustí, napište kanceláři OSH, ať vás do sboru přidá – nebo to za vás navrhne kolega v <a href="#sb-mujsbor">Můj sbor</a>.</p>
+<p><b>Okres:</b> lidé uvedení v seznamu uživatelů okresu s rolemi (Akce, Termíny, Dokumenty, Příspěvky, Sbory, Přihlášky, Soutěže, Majetek, Správce). Vpravo nahoře je tlačítko s vašimi <b>iniciálami</b> – nabídka <b>Účet a nastavení</b>: kdo má víc sborů nebo i roli v okrese, tam přepíná mezi okresem a sbory; dále Návody a Odhlásit se.</p>
+
+<h3 id="plocha">Spojka na ploše telefonu</h3>
+<p>Spojku nemusíte stahovat z obchodu s aplikacemi. Přidáte si ji na plochu jako ikonu – pak se otevře jedním klepnutím, přes celou obrazovku a bez adresního řádku, jako běžná aplikace.</p>
+<p><b>iPhone a iPad (Safari)</b></p>
+<ol>
+<li>Otevřete <a href="Aplikace%20OSH.dc.html">Spojku</a> v <b>Safari</b>.</li>
+<li>Klepněte na <b>Sdílet</b> (čtvereček se šipkou nahoru) – na iPhonu v dolní liště, na iPadu nahoře. V novějších verzích iOS je Sdílet v nabídce pod tlačítkem <b>⋯</b>.</li>
+<li>V nabídce sjeďte níž a vyberte <b>Přidat na plochu</b>. Když tam není, klepněte úplně dole na <b>Upravit akce</b> a přidejte ji.</li>
+<li>Název nechte „Spojka“ a klepněte na <b>Přidat</b> (vpravo nahoře).</li>
+</ol>
+<figure class="snimek"><a href="assets/navody/plocha-ios.jpg" target="_blank" rel="noopener"><img src="assets/navody/plocha-ios.jpg" alt="Tři kroky na iPhonu: v Safari tlačítko Sdílet, v nabídce Přidat na plochu, ikona Spojka na ploše" loading="lazy"></a><figcaption>iPhone: Sdílet → Přidat na plochu → Přidat (schéma).</figcaption></figure>
+<p><b>Android (Chrome)</b></p>
+<ol>
+<li>Otevřete <a href="Aplikace%20OSH.dc.html">Spojku</a> v <b>Chromu</b>.</li>
+<li>Vpravo nahoře klepněte na <b>⋮</b> (tři tečky).</li>
+<li>Vyberte <b>Přidat na plochu</b> – v některých telefonech se volba jmenuje <b>Instalovat aplikaci</b>. Chrome někdy nabídne instalaci sám lištou dole.</li>
+<li>Potvrďte <b>Instalovat</b> (nebo <b>Přidat</b>). Ikona se objeví na ploše; když ne, najdete ji v seznamu aplikací a přetáhnete na plochu.</li>
+</ol>
+<figure class="snimek"><a href="assets/navody/plocha-android.jpg" target="_blank" rel="noopener"><img src="assets/navody/plocha-android.jpg" alt="Tři kroky na Androidu: v Chromu tlačítko se třemi tečkami, v nabídce Přidat na plochu, ikona Spojka na ploše" loading="lazy"></a><figcaption>Android: ⋮ → Přidat na plochu → Instalovat (schéma).</figcaption></figure>
+<div class="dal"><b>Dobré vědět</b><ul><li>Na iPhonu se po prvním otevření z plochy <b>přihlaste znovu</b> – Spojka z plochy si pamatuje přihlášení zvlášť od Safari.</li><li>Nové verze se načtou samy, nic se ručně neaktualizuje.</li><li>Ikonu odeberete jako jakoukoli jinou aplikaci (podržet prst → Odstranit). Data ani přihlášení sboru tím nezmizí.</li><li>V jiném prohlížeči (Firefox, Samsung Internet, Edge) je podobná volba „Přidat na plochu“ v nabídce.</li></ul></div>
+
+<h3 id="orientace">Přehled, zvonek, telefon</h3>
+<ul>
+<li><b>Přehled</b> ukazuje, co čeká právě na vás – podle sboru a vašich rolí. Sbor má nahoře seznam <b>Co máte udělat</b> (například vyřídit přihlášku nového člena nebo doplnit vrácenou žádost); kliknutím na řádek se dostanete rovnou tam. Když je prázdný, okres po vás nic nepotřebuje.</li>
+<li><b>Zvonek</b> nahoře hlásí novinky: schválené žádosti, otevřené přihlášky do soutěží, přestupy k souhlasu, věci ke schválení. Kliknutím se dostanete rovnou na místo.</li>
+<li>Důležité změny chodí i <b>e-mailem</b> (na kontakt žádosti a na e-mail sboru).</li>
+<li>Nahoře jsou <b>skupiny</b> (sbor: Přehled, Akce, Členové, Sbor, Vybavení) a pod nimi jejich položky – třeba <b class="cesta">Akce → Soutěže</b>. Na <b>telefonu</b> jsou skupiny ve spodní liště, další pod Více (nahoře ve Více je i <b>Účet a nastavení</b>). Přepínání okresu a sborů, návody a odhlášení jsou v nabídce pod <b>iniciálami</b> vpravo nahoře.</li>
+<li><b>Seznamy</b> mají nahoře záložky s počty (první je to, co čeká na vás) a hledání. Řádek, kde máte něco udělat, má vlevo barevný proužek a vpravo krok (např. <i>Ke schválení</i>, <i>Dát souhlas</i>). Kliknutím na řádek otevřete detail, nebo se řádek rozbalí s tlačítky (přihlášky a přestupy ve sboru, žádosti sboru, školení, zápůjčky).</li>
+<li>Adresu stránky jde poslat kolegovi – otevře stejnou obrazovku (po přihlášení).</li>
+</ul>
+<figure class="snimek"><a href="assets/navody/sbor-prehled.jpg" target="_blank" rel="noopener"><img src="assets/navody/sbor-prehled.jpg" alt="Přehled sboru: nejbližší akce a uzávěrky a nové dokumenty, nahoře skupiny navigace a zvonek" loading="lazy"></a><figcaption>Přehled sboru – v modrém pruhu skupiny Přehled, Akce, Členové, Vybavení a Sbor, vpravo zvonek s novinkami, nahoře odkaz Návody.</figcaption></figure>
+
+
+<h3 id="nacitani">Načítání a výpadek spojení</h3>
+<div style="display:flex;gap:24px;flex-wrap:wrap;align-items:flex-start;margin:8px 0 16px;">
+<div style="flex:1 1 200px;border:2px solid var(--color-divider,#d9d9d9);padding:8px;"><spojka-nacitani velikost="72" ukazka></spojka-nacitani></div>
+<div style="flex:1 1 200px;border:2px solid var(--color-divider,#d9d9d9);padding:8px;"><spojka-nacitani velikost="72" ukazka="offline" text-offline="Bez spojení k internetu"></spojka-nacitani></div>
+</div>
+<ul>
+<li>Když Spojka čeká na data, <b>spojuje se znak</b> – „Spojuji data…“. U rychlé odpovědi ho ani neuvidíte. Seznamy místo něj ukazují šedé obrysy řádků, tlačítko při ukládání znak a text (Ukládám…, Odesílám…).</li>
+<li>Načtení ze serveru trvá běžně pár sekund. Když trvá déle než 12 sekund, objeví se „Ještě chvíli…“, po 30 sekundách „Nepodařilo se načíst data.“ s tlačítky <b>Zkusit znovu</b> a <b>Napsat správci</b> (předvyplněný e-mail s adresou obrazovky).</li>
+<li><b>Bez internetu</b> je znak šedý a nehýbe se. Nahoře je proužek „Bez spojení k internetu – zobrazuji naposledy načtená data“: co už jste otevřeli, vidíte dál, ale uložit teď nic nejde (tlačítko napíše „Bez spojení – uložte znovu po připojení“). Po připojení se data načtou sama a krátce se ukáže „Spojení obnoveno“.</li>
+<li>Data se načtou při otevření obrazovky a pak se samy nemění. Aktuální stav (nový hlas, nová žádost) stáhne tlačítko <b>↻ Načíst znovu</b> – je nahoře u každého seznamu i v otevřeném detailu vedle tlačítka Zpět. Když se do Spojky vrátíte po minutě a déle (jiná záložka, zamčený telefon), otevřená obrazovka se obnoví sama.</li>
+<li>Závodní panel ukládá i bez signálu – zápisy odešle sám, až bude spojení.</li>
+</ul>
+
+<h3 id="chyba">Nahlásit chybu</h3>
+<ul>
+<li>Ve Spojce klikněte vpravo nahoře na <b>své iniciály → Nahlásit chybu</b> (jde to i z přihlašovací obrazovky). Na webu je odkaz <b>Nahlásit chybu</b> dole v patičce.</li>
+<li>Napište pár slov, co se stalo a co jste čekali. Kde jste byli, v jakém prohlížeči a co se dělo těsně předtím, přidá Spojka sama – co přesně odešle, uvidíte pod <b>Co se odešle automaticky</b>.</li>
+<li><b>Snímek obrazovky</b> (nepovinný) hodně pomůže: na počítači <b>Vyfotit tuto stránku</b> (prohlížeč se zeptá, co sdílet – vyberte tuto kartu), nebo snímek z klávesy PrtSc vložte přes Ctrl+V. Na telefonu udělejte snímek tlačítky telefonu a vyberte ho z galerie.</li>
+<li>Na snímku je vidět vše, co máte na obrazovce. Hlášení i snímek dostanou jen správci aplikace; snímek se po půl roce maže.</li>
+</ul>
+
+<h3 id="kdo-schvaluje">Kdo co schvaluje</h3>
+<div class="tab"><table>
+<thead><tr><th>Co sbor podá</th><th>Kdo v okrese rozhodne</th><th>Kde to okres najde</th></tr></thead>
+<tbody>
+<tr><td>Žádost o pořádání akce nebo soutěže</td><td>role Akce</td><td>Sbory → Žádosti</td></tr>
+<tr><td>Vybavení okresu (k akci i bez akce)</td><td>role Majetek – u akce až po jejím schválení</td><td>Majetek → Výpůjčky → Rezervace sborů</td></tr>
+<tr><td>Změna lidí a údajů sboru</td><td>role Sbory</td><td>Sbory → Změny sborů</td></tr>
+<tr><td>Přihláška nového člena (předaná okresu)</td><td>role Přihlášky</td><td>Sbory → Přihlášky členů</td></tr>
+<tr><td>Přestup člena (po souhlasu obou sborů)</td><td>role Přihlášky</td><td>Sbory → Přestupy</td></tr>
+<tr><td>Přihláška družstva do soutěže</td><td>nikdo – platí hned (do uzávěrky)</td><td>Akce → Soutěže → detail soutěže</td></tr>
+</tbody></table></div>
+
+<h2 id="sbory">Pro sbory</h2>
+
+<h3 id="sb-kalendar">Kalendář a dokumenty</h3>
+<ul>
+<li><b>Kalendář</b> – akce a termíny okresu (uzávěrky, jednání, soutěže) včetně těch jen pro sbory, sbory s mladými hasiči nebo váš okrsek.</li>
+<li><b>Dokumenty</b> – zápisy a dokumenty orgánů okresu, které okres zveřejnil. Štítek ukáže, pro koho jsou (veřejnost, sbory, okrsek…). Filtrujte podle orgánu.</li>
+</ul>
+
+<h3 id="sb-mujsbor">Můj sbor – lidé a údaje</h3>
+<ol>
+<li>Otevřete <b class="cesta">Sbor → Můj sbor</b>. Uvidíte lidi sboru s funkcemi a údaje sboru (mladí hasiči, jednotka, sport, IČO, web, účet).</li>
+<li>Navrhněte změny: <b>přidat</b> člověka (jméno, e-mail, funkce), <b>upravit</b> funkci, <b>odebrat</b>, nebo změnit údaje sboru. Změny se sbírají do jednoho návrhu.</li>
+<li>Klikněte na <b>Odeslat okresu</b>. Okres (role Sbory) návrh schválí a změny se samy provedou – přidaný člověk se pak může přihlašovat a dostává poštu sboru.</li>
+</ol>
+<figure class="snimek"><a href="assets/navody/sbor-mujsbor.jpg" target="_blank" rel="noopener"><img src="assets/navody/sbor-mujsbor.jpg" alt="Můj sbor: seznam lidí s funkcemi a údaje sboru" loading="lazy"></a><figcaption>Můj sbor – u lidí Upravit / Odebrat, dole Přidat člověka; vpravo údaje sboru a Navrhnout změnu údajů.</figcaption></figure>
+<p class="tip">Dokud okres nerozhodl, můžete návrh zrušit. Funkce určují i rozesílky okresu (starostové, vedoucí mladých hasičů, pokladníci, jednatelé) – držte je aktuální.</p>
+<div class="dal"><b>Co bude dál</b><ul><li>Okres návrh schválí – dostanete e-mail a změny se samy provedou (nový člověk se může hned přihlásit a dostává poštu sboru).</li><li>Okres návrh zamítne – v e-mailu je důvod; upravte ho a pošlete znovu.</li><li>Stav návrhu vidíte dole v Můj sbor.</li></ul></div>
+
+
+<h3 id="sb-akce">Žádost o pořádání akce nebo soutěže</h3>
+<ol>
+<li><b class="cesta">Akce → Žádosti → Nová žádost</b>. Vyberte typ (akce nebo soutěž), vyplňte název, datum a čas, místo, pro koho akce je, kontakt a popis.</li>
+<li>Potřebujete <b>vybavení okresu</b>? Po vyplnění data uvidíte u každé nabízené věci, jestli je v termínu volná, a zaškrtnete ji.</li>
+<li>Přiložte plakát nebo propozice (PDF nebo obrázek do 10 MB) a odešlete.</li>
+<li>Dokud okres nerozhodl, žádost upravíte nebo zrušíte (<b>Zrušit žádost</b>). Vrácenou žádost doplňte a podejte znovu.</li>
+</ol>
+<figure class="snimek"><a href="assets/navody/sbor-zadost.jpg" target="_blank" rel="noopener"><img src="assets/navody/sbor-zadost.jpg" alt="Formulář nové žádosti o pořádání akce s výběrem vybavení okresu" loading="lazy"></a><figcaption>Nová žádost – po vyplnění data se u vybavení ukáže, co je volné; obsazené vybrat nejde.</figcaption></figure>
+<div class="dal"><b>Co bude dál</b><ul><li>Žádost je ve stavu <b>Podáno</b> – čeká na okres (role Akce). Ještě ji můžete upravit nebo zrušit.</li><li><b>Schváleno</b> – přijde e-mail, akce je v kalendáři okresu a na webu. U soutěže se objeví v záložce Soutěže s tlačítkem Spravovat soutěž.</li><li>Vybavení k akci pak potvrdí správce majetku – zvlášť e-mail. Předání a vrácení s ním domluvte, podepíšete předávací protokol.</li><li><b>Vráceno k doplnění</b> – v e-mailu je, co doplnit; opravte žádost a podejte ji znovu. <b>Zamítnuto</b> – důvod je v e-mailu.</li></ul></div>
+
+
+<h3 id="sb-vybaveni">Zapůjčení vybavení (bez akce)</h3>
+<ol>
+<li><b class="cesta">Vybavení → Půjčit vybavení</b>.</li>
+<li>Vyplňte termín od – do. U každé věci se ukáže, jestli je volná; obsazenou vybrat nejde.</li>
+<li>Napište, k čemu vybavení potřebujete, případně místo a poznámku (např. kdy si ho vyzvednete), a <b>Odeslat žádost</b>.</li>
+<li>Správce majetku žádost potvrdí nebo zamítne – přijde e-mail. Při převzetí podepíšete předávací protokol, při vrácení protokol o vrácení.</li>
+</ol>
+<p>V <b>Vaše zápůjčky</b> vidíte stav všech věcí (i těch k akcím). Samostatnou zápůjčku zrušíte, dokud není vydaná.</p>
+<figure class="snimek"><a href="assets/navody/sbor-vybaveni.jpg" target="_blank" rel="noopener"><img src="assets/navody/sbor-vybaveni.jpg" alt="Žádost o zápůjčku vybavení: termín, účel, výběr věcí s dostupností a přehled zápůjček" loading="lazy"></a><figcaption>Vybavení – formulář zápůjčky (obsazená věc je šedá) a pod ním Vaše zápůjčky se stavem každé věci.</figcaption></figure>
+<div class="dal"><b>Co bude dál</b><ul><li><b>Čeká na okres</b> – žádost má správce majetku okresu (dostal e-mail).</li><li><b>Potvrzeno</b> – přijde e-mail; domluvte si převzetí. Při převzetí podepíšete předávací protokol, věc je pak <b>Vydáno</b>.</li><li>Po akci věc vraťte – podepíšete protokol o vrácení, stav <b>Vráceno</b>.</li><li><b>Nepotvrzeno</b> – důvod je u věci a v e-mailu (např. obsazeno, v opravě); zkuste jiný termín.</li></ul></div>
+
+
+<h3 id="sb-souteze">Soutěže</h3>
+<ol>
+<li><b class="cesta">Akce → Soutěže</b> ukazuje soutěže s otevřenými přihláškami a ty, kde máte družstvo. Všechny soutěže a výsledky okresu jsou na webu (odkaz nahoře).</li>
+<li>Filtry: typ, kategorie, družstva / jednotlivci, rok, Jen naše.</li>
+<li>Otevřete soutěž. V záložce <b>Informace</b> je organizační zabezpečení (PDF), uzávěrka, startovné (i s QR platbou) a počty přihlášených.</li>
+<li><b>Naše družstva → Přihlásit družstvo nebo závodníka</b>: vyberte kategorii, název družstva (víc družstev odlište A, B…) a soupisku ze svých členů (<a href="#sb-soupiska">Soupiska družstva</a>). Do uzávěrky jde soupisku upravit i družstvo odhlásit.</li>
+<li>Po uzávěrce najdete <b>Startovní pořadí</b>, u Hry Plamen v Naše družstva i <b>Kdy nastupujete</b> (časy se během dne posouvají podle skutečnosti). Po zveřejnění <b>Výsledky</b> – vaše družstva jsou zvýrazněná.</li>
+</ol>
+<figure class="snimek"><a href="assets/navody/sbor-souteze.jpg" target="_blank" rel="noopener"><img src="assets/navody/sbor-souteze.jpg" alt="Seznam soutěží sboru s filtry a štítkem stavu pro sbor" loading="lazy"></a><figcaption>Soutěže – nahoře odkaz na všechny soutěže na webu, filtry, nadcházející a proběhlé; štítek vpravo říká, co je u vás na řadě.</figcaption></figure>
+<figure class="snimek"><a href="assets/navody/sbor-soutez.jpg" target="_blank" rel="noopener"><img src="assets/navody/sbor-soutez.jpg" alt="Detail soutěže se záložkami Informace, Naše družstva, Startovní pořadí a Výsledky" loading="lazy"></a><figcaption>Detail soutěže – záložky, přepínač kategorie a vaše družstva zvýrazněná ve výsledcích.</figcaption></figure>
+<p class="tip">Limity družstev na sbor hlídá aplikace podle organizačního zabezpečení.</p>
+<div class="dal"><b>Co bude dál</b><ul><li>Do uzávěrky můžete družstva přidávat a odhlašovat. Startovné zaplaťte podle Informací (QR platba).</li><li>Po uzávěrce je hotové <b>Startovní pořadí</b> – změny už jen přes pořadatele nebo okres.</li><li>V den soutěže sledujte u Hry Plamen <b>Kdy nastupujete</b> (obnovte stránku).</li><li>Po zveřejnění výsledků přijde upozornění do zvonku; výsledky jsou v aplikaci i na webu, s PDF výsledkovou listinou.</li></ul></div>
+
+
+<h3 id="sb-soupiska">Soupiska družstva</h3>
+<ol>
+<li>V přihlášce (<b class="cesta">Akce → Soutěže</b> → soutěž → <b>Naše družstva</b>) vyberte kategorii. Nahoře soupisky uvidíte, kdo do ní smí – například „narození 2012 a později · 5 členů“. Ročníky z organizačního zabezpečení soutěže mají přednost před obecnými pravidly.</li>
+<li>Do pole <b>Vybrat člena</b> napište část jména a u člena klikněte na <b>Přidat</b>. Kdo do kategorie nesmí, je šedě s důvodem (např. „starší než 11 let v roce 2027“, „kategorie jen pro dívky“, „už v družstvu Ukázkov A“). Pořadí změníte šipkami.</li>
+<li>Člověk, který v seznamu lidí sboru není: <b>Není v seznamu – zadat ručně</b> (jméno, příjmení, datum narození, obec; u hosta jeho SDH). U přihlášky bude označený <b>zadáno ručně</b>; hosty z jiných SDH a nečleny ze seznamu má okres označené „SDH …“ / „nečlen“. Lidi, které přihlašujete opakovaně, si raději přidejte do seznamu (Členové → Lidé sboru).</li>
+<li><b>Přihlásit</b>. Neúplnou soupisku můžete uložit a doplnit do uzávěrky tlačítkem <b>Soupiska</b> u družstva.</li>
+<li><b>Přihlášky k tisku (PDF)</b>: vyplňte údaje vedoucího (zůstanou jen ve vašem prohlížeči) a u družstva nebo kategorie jednotlivců klikněte na <b>Stáhnout PDF</b>. Přihláška má tvar přihlášek okresní rady mládeže – jméno, datum narození, člen SDH a obec. U uzlové štafety je jedna přihláška za celý sbor. Vytiskněte, podepište a orazítkujte k prezenci.</li>
+</ol>
+<figure class="snimek"><a href="assets/navody/sbor-soupiska.jpg" target="_blank" rel="noopener"><img src="assets/navody/sbor-soupiska.jpg" alt="Přihláška do soutěže se soupiskou: vybraní členové, pravidla kategorie a nabídka členů, nevhodní šedě s důvodem" loading="lazy"></a><figcaption>Soupiska – nahoře pravidla kategorie, pod nimi pozice a nabídka členů; kdo nesmí, je šedě s důvodem.</figcaption></figure>
+<div class="dal"><b>Co bude dál</b><ul><li>Do uzávěrky můžete soupisku měnit; po uzávěrce jen přes pořadatele nebo okres.</li><li>Okres u přihlášky vidí soupisku a u každého vztah ke sboru, který jste uvedli (člen sboru, SDH X, nečlen, zadáno ručně). Pořádající sbor soupisky nevidí – přihlášku v PDF přineste k prezenci.</li></ul></div>
+
+
+<h3 id="sb-poradani">Pořádání vlastní soutěže</h3>
+<ol>
+<li>Podejte žádost o pořádání soutěže (<a href="#sb-akce">Žádosti</a>). Po schválení okresem se soutěž objeví v Soutěžích s tlačítkem <b>Spravovat soutěž</b>.</li>
+<li>Doplňte kategorie, uzávěrku, hlavního rozhodčího a organizační zabezpečení (vytvoří se PDF) a <b>otevřete přihlášky</b> – sbory okresu se přihlásí samy, hosty přidáte vy.</li>
+<li>Po uzávěrce vylosujte startovní pořadí, v den soutěže <b>Zahájit závod</b> – vzniknou odkazy a QR kódy pro rozhodčí (zapisují v telefonu, funguje i bez signálu).</li>
+<li>Hlavní rozhodčí výsledky ověří, vy je <b>zveřejníte</b> – objeví se na webu i s PDF výsledkovou listinou.</li>
+</ol>
+
+<h3 id="sb-clenove">Noví členové</h3>
+<ol>
+<li><b>Online přihláška</b>: uchazeč vyplní přihlášku na webu (Dokumenty → Přihláška do sboru, nebo karta vašeho sboru). Vy ji v <b class="cesta">Členové → Přihlášky členů</b> posoudíte (výbor): přijmout, nechat doplnit, nebo nepřijmout – uchazeč dostane e-mail.</li>
+<li>Přihlášku jde zadat i sami (<b>Nová přihláška</b>), např. podle papírové.</li>
+<li>Po zaplacení příspěvku sboru (QR platba) označte <b>Zaplaceno</b>, vytiskněte přihlášku k podpisu, nahrajte <b>sken</b> a <b>fotku</b> člena.</li>
+<li><b>Předat okresu</b> – okres přihlášku zkontroluje a zapíše do evidence. Odvod okresu zaplatíte podle QR v téže obrazovce a označíte ho.</li>
+</ol>
+<figure class="snimek"><a href="assets/navody/sbor-clenove.jpg" target="_blank" rel="noopener"><img src="assets/navody/sbor-clenove.jpg" alt="Přihlášky členů ve sboru: odkaz na online přihlášku, nastavení a karty přihlášek" loading="lazy"></a><figcaption>Přihlášky členů – odkaz na online přihlášku pro uchazeče, nastavení příspěvků a karty přihlášek s dalším krokem.</figcaption></figure>
+<p class="tip">Rodné číslo a adresu aplikace v tabulkách neukládá – jsou jen ve vyplněném PDF. Výši příspěvků sboru nastavíte v Nastavení přihlášek.</p>
+<div class="dal"><b>Co bude dál</b><ul><li>Každá karta přihlášky ukazuje fázi a co je teď na vás (posoudit, zaplaceno, sken, fotka, předat).</li><li>Po předání ji okres zkontroluje: <b>schválí</b> a zapíše do evidence SH ČMS, nebo ji <b>vrátí</b> s důvodem – opravte a předejte znovu.</li><li>Odvod okresu za nové členy zaplaťte podle QR (i později); okres ho potvrdí.</li></ul></div>
+
+
+<h3 id="sb-prestupy">Přestupy</h3>
+<ul>
+<li>Člen požádá o přestup na webu (Dokumenty → Přestup do jiného sboru) nebo ho za přijímající sbor zadáte vy v <b class="cesta">Členové → Přestupy</b>.</li>
+<li>Domovský sbor dá <b>souhlas</b> nebo nesouhlas s důvodem, přijímající sbor souhlasí už podáním. Sbor z jiného okresu potvrdí papírový přestupní lístek – nahrajte jeho sken.</li>
+<li>Okres přestup zapíše do evidence a dá vědět oběma sborům.</li>
+</ul>
+<figure class="snimek"><a href="assets/navody/sbor-prestupy.jpg" target="_blank" rel="noopener"><img src="assets/navody/sbor-prestupy.jpg" alt="Přestupy členů ve sboru s tlačítky Souhlasím s přestupem a Nesouhlasím" loading="lazy"></a><figcaption>Přestupy – u žádosti o odchod člena Souhlasím s přestupem / Nesouhlasím a předvyplněný přestupní lístek v PDF.</figcaption></figure>
+<div class="dal"><b>Co bude dál</b><ul><li>Když souhlasí oba sbory, přestup čeká na okres (role Přihlášky).</li><li>Okres ho provede s datem – přijde e-mail oběma sborům i členovi. Nesouhlas sboru přestup ukončí (s důvodem).</li></ul></div>
+
+
+<h3 id="sb-seznam">Lidé sboru</h3>
+<p>Interní seznam lidí, které přihlašujete na soutěže a školení – soupisky a přihlášky pak vyplníte výběrem. <b>Seznam vede jen váš sbor</b>: nevidí ho okres ani jiné sbory a není propojený s evidencí SH ČMS (evidencesdh.cz). Za údaje v něm odpovídá sbor; okres jen provozuje nástroj.</p>
+<ol>
+<li><b class="cesta">Členové → Lidé sboru</b>: při prvním otevření si přečtěte poučení a klikněte na <b>Rozumím, seznam vede náš sbor</b> (za sbor stačí jednou; text najdete kdykoli pod odkazem <b>Co to znamená</b>).</li>
+<li><b>Přidat člověka</b>: jméno, příjmení, datum narození, pohlaví (kvůli soupiskám dívek a chlapců), obec (do přihlášek), vztah ke sboru (člen našeho sboru / člen jiného SDH + jeho sbor / nečlen) a případně číslo průkazu. Rodné číslo ani adresu nikam nepište. Člena jiného sboru nebo nečlena přidávejte jen tehdy, když za vás soutěží či se školí opakovaně.</li>
+<li><b>K převzetí</b>: lidé ze zapsaných přihlášek a provedených přestupů do vašeho sboru, kteří v seznamu ještě nejsou. <b>Přidat do seznamu</b> překopíruje jméno a datum narození, vy doplníte pohlaví a obec. <b>Nepřidávat</b> kandidáta skryje (jen v tomto prohlížeči). Nic se do seznamu nepřidá samo.</li>
+<li>Záložky Všichni / Mladí hasiči / Dorost / Dospělí / Hosté a nečleni, hledání a filtr vztahu. Kliknutím na řádek <b>Upravit</b> nebo <b>Smazat ze seznamu</b> – odeslané soupisky a přihlášky na školení zůstávají.</li>
+</ol>
+<figure class="snimek"><a href="assets/navody/sbor-seznam.jpg" target="_blank" rel="noopener"><img src="assets/navody/sbor-seznam.jpg" alt="Lidé sboru: záložky kategorií, hledání, sekce K převzetí a tabulka lidí se vztahem ke sboru" loading="lazy"></a><figcaption>Lidé sboru – nahoře K převzetí z přihlášek a přestupů, dole seznam s kategoriemi a vztahem ke sboru.</figcaption></figure>
+<div class="dal"><b>Co bude dál</b><ul><li>Záznam, který <b>2 roky</b> nepoužijete v žádné soupisce ani přihlášce na školení, se automaticky smaže – 30 dní předem přijde e-mail se jmény; stačí záznam otevřít a uložit, nebo ho použít.</li><li>Lidé v seznamu mají právo vědět, co o nich vedete, a žádat výmaz – obracejí se na sbor.</li></ul></div>
+
+<h3 id="sb-skoleni">Školení a kvalifikace</h3>
+<ol>
+<li><b class="cesta">Členové → Školení</b>: školení, kurzy a zkoušky odborností, které vypsal okres – termín, místo, uzávěrka, volná místa, poplatek a studijní materiály.</li>
+<li>Klikněte na školení – řádek se rozbalí s podrobnostmi a vašimi přihlášenými. <b>Přihlásit členy</b> → zaškrtněte lidi ze seznamu členů. Koho přihlásit nejde (věk, už přihlášený), je šedě s důvodem. U zkoušky s víc odbornostmi u každého dítěte vyberte, kterou bude skládat; u společného kurzu (např. vedoucí mládeže III. a II. stupně) stupeň. U kurzu a obnovy u každého zvolte <b>Nová</b>, nebo <b>Obnova</b>. Kdo v seznamu není: <b>+ Člověk, který není v seznamu</b>. → <b>Přihlásit</b>.</li>
+<li>Do začátku školení jde člověka <b>Odhlásit</b>.</li>
+<li>U některých školení se lidé mohou přihlásit i sami na webu (<b>Vzdělávání → Školení a odbornosti → Přihlásit se</b>). Když někdo zvolí váš sbor, přijde vám e-mail a v seznamu ho uvidíte s poznámkou „přihlásil(a) se z webu“. Neznáte ho? Dejte vědět okresu.</li>
+<li>Záložka <b>Kvalifikace členů</b>: kdo má jakou kvalifikaci a do kdy platí. <b>Končí platnost</b> = do 90 dní.</li>
+<li>Na test a zkoušky odborností se připravíte na webu: <b>Vzdělávání → Cvičné otázky</b> (i z Mladých hasičů). Vyberete sadu a pak:
+<ul><li><b>Učit se</b> – otázka po otázce, hned uvidíte správnou odpověď. Co zodpovíte správně, už se neukáže; chybnou dostanete znovu po pár dalších. Postup si pamatuje prohlížeč (Zvládnuto 12 z 45).</li>
+<li><b>Test nanečisto</b> – stejný počet otázek a chyb jako na školení, vyhodnocení na konci.</li>
+<li><b>Všechny otázky</b> – přehled po okruzích se správnou odpovědí, zvládnuté jde skrýt.</li></ul>
+U sady s poznámkou „na testu na školení výběr právě z nich“ se losuje přímo z těchto otázek. Hodí se i pro děti před zkouškou odborností.</li>
+<li><b>Cvičné otázky ZHVB – příprava hlídek mladých hasičů</b> (první sada): nahoře vyberte kategorii hlídky – <b>Přípravka, Mladší, Starší, Dorost</b> (prohlížeč si ji pamatuje). Otázky jsou z Rámcového OZ ZHVB – turistické a topografické značky, stopy, stromy a rostliny, poznávání uzlů, značky technických prostředků PO, první pomoc, tísňová volání – a jen v rozsahu dané kategorie (např. značky 1–10 u přípravky, 1–40 u dorostu). U značek, přírody a uzlů je obrázek nad otázkou. Test nanečisto má 20 otázek a ukáže „x správně z 20“ (bez hranice úspěchu).</li>
+</ol>
+<figure class="snimek"><a href="assets/navody/sbor-skoleni.jpg" target="_blank" rel="noopener"><img src="assets/navody/sbor-skoleni.jpg" alt="Školení ve sboru: vypsaná školení, přihlášení členové a výběr členů k přihlášení" loading="lazy"></a><figcaption>Školení – u každého školení vaši přihlášení a výběr dalších členů ze seznamu.</figcaption></figure>
+<figure class="snimek"><a href="assets/navody/web-procvicovani.jpg" target="_blank" rel="noopener"><img src="assets/navody/web-procvicovani.jpg" alt="Procvičování otázek na webu: otázka s vyznačenou správnou odpovědí, postup Zvládnuto, režimy Učit se, Test nanečisto a Všechny otázky" loading="lazy"></a><figcaption>Web → Procvičování otázek: učení otázku po otázce.</figcaption></figure>
+<figure class="snimek"><a href="assets/navody/web-zhvb.jpg" target="_blank" rel="noopener"><img src="assets/navody/web-zhvb.jpg" alt="Cvičné otázky ZHVB: výběr kategorie Přípravka, Mladší, Starší, Dorost a otázka s obrázkem turistické značky" loading="lazy"></a><figcaption>Cvičné otázky ZHVB – nahoře kategorie hlídky, u značek obrázek nad otázkou.</figcaption></figure>
+<figure class="snimek"><a href="assets/navody/sbor-kvalifikace.jpg" target="_blank" rel="noopener"><img src="assets/navody/sbor-kvalifikace.jpg" alt="Kvalifikace členů sboru se štítky Platná, Končí platnost, Bez omezení" loading="lazy"></a><figcaption>Kvalifikace členů – nahoře ty, kterým končí platnost.</figcaption></figure>
+<div class="dal"><b>Co bude dál</b><ul><li>Po školení okres zapíše výsledky – přijde e-mail a absolventům se kvalifikace objeví v záložce Kvalifikace členů.</li><li>90 a 30 dní před koncem platnosti přijde e-mail. Kvalifikaci z kurzu jinde (kraj, ústředí) zapíše okres podle kopie osvědčení – pošlete mu ji.</li></ul></div>
+
+
+<h2 id="vv">Pro členy VV</h2>
+<p>Sekce <b class="cesta">VV → Jednání VV</b> je jen pro členy výkonného výboru (v listu Uživatelé sloupec <b>VV</b> = ANO nebo zapisovatel). Kdo má jen tuto roli, vidí po přihlášení Přehled a VV. Sbory ani ostatní role okresu ji nevidí. Přihlašujete se stejně jako ostatní – kódem na e-mail (<a href="#prihlaseni">Přihlášení</a>), na telefonu nejlépe ze <a href="#plocha">Spojky na ploše</a>.</p>
+
+<h3 id="vv-hlasovani">Hlasování per rollam</h3>
+<ol>
+<li>Když se otevře hlasování, přijde vám e-mail s odkazem. Na <b>Přehledu</b> je karta <b>Čeká na váš hlas</b> a číslo u VV.</li>
+<li>Otevřete jednání. Nahoře je termín (do kdy hlasovat, kolik zbývá), kolik členů už hlasovalo a <b>kdy je usnesení přijato</b> (kolik hlasů Pro je potřeba); pod tím <b>Podklady</b> – soubory a odkazy otevřete tlačítkem Otevřít.</li>
+<li>U každého bodu usnesení klepněte na <b>Pro</b>, <b>Proti</b> nebo <b>Zdržuji se</b>. Hlas se uloží hned a přijde vám potvrzení e-mailem. Při víc bodech jde hlasovat o všech stejně jedním klepnutím (Pro všem…).</li>
+<li>Do termínu jde hlas <b>změnit</b> – klepněte na jinou volbu. Platí poslední hlas; předchozí zůstane v záznamu jako změněný.</li>
+<li>K jednání nebo k bodu můžete napsat <b>připomínku</b> (dole). Navrhujete-li další podklad, vložte do připomínky odkaz.</li>
+</ol>
+<figure class="snimek"><a href="assets/navody/vv-prehled.jpg" target="_blank" rel="noopener"><img src="assets/navody/vv-prehled.jpg" alt="Přehled člena VV na telefonu s kartou Čeká na váš hlas a spodní lištou Přehled a VV" loading="lazy"></a><figcaption>Přehled na telefonu – karta Čeká na váš hlas; dole jen Přehled a VV.</figcaption></figure>
+<figure class="snimek"><a href="assets/navody/vv-hlasovani.jpg" target="_blank" rel="noopener"><img src="assets/navody/vv-hlasovani.jpg" alt="Hlasování per rollam na telefonu: termín, kvórum, podklady a u každého bodu tlačítka Pro, Proti, Zdržuji se" loading="lazy"></a><figcaption>Hlasování na telefonu – podklady a velká tlačítka u každého bodu.</figcaption></figure>
+<div class="dal"><b>Co bude dál</b><ul><li>24 hodin před termínem přijde připomínka těm, kdo ještě nehlasovali.</li><li>Hlasování se uzavře v termínu, nebo dřív, když hlasují všichni. Usnesení je přijato, když pro něj hlasuje <b>nadpoloviční většina všech členů VV</b> – počítá se z členů při otevření hlasování (např. 9 členů → potřeba 5 hlasů Pro, i když někdo nehlasoval). U bodu uvidíte „Přijato: 5 Pro z 9 členů VV, potřeba 5“.</li><li>Po uzavření přijde všem e-mail s výsledkem a vznikne <b>Záznam o hlasování (PDF)</b> – kdo jak hlasoval, připomínky, navrhovatel a zapisovatel. Záznam se uloží i do složky Orgány OSH PZ → VV jako „VV RRRRMMDD Hlasování per rollam – …“; na web jde jen po schválení jako ostatní dokumenty.</li></ul></div>
+
+<h3 id="vv-zalozit">Založení jednání</h3>
+<ol>
+<li><b class="cesta">VV → Jednání VV → Nové jednání</b> – může kterýkoli člen VV; stanete se <b>navrhovatelem</b>. Vyplňte název, typ (<b>per rollam</b> = hlasování ve Spojce, <b>zasedání</b> = schůze), termín (u per rollam do kdy hlasovat) a zapisovatele (výchozí jste vy). Kolik hlasů je potřeba, počítá Spojka sama podle typu jednání.</li>
+<li>Přidejte <b>body usnesení</b> – krátký název a přesné znění („VV schvaluje …“). Pořadí změníte šipkami.</li>
+<li>Uložte – jednání je <b>koncept</b> (vidí ho jen navrhovatel, zapisovatel a stálý zapisovatel). Nahrajte <b>podklady</b>: soubor (PDF, Word, Excel, obrázek, do 10 MB) nebo odkaz. Soubory nejsou sdílené odkazem – členům VV je posílá Spojka.</li>
+<li><b>Otevřít hlasování</b> – všem členům VV přijde e-mail. Text pro WhatsApp zkopíruje tlačítko <b>Kopírovat text pro WhatsApp</b>.</li>
+<li><b>Hlas z WhatsAppu nebo telefonu</b> zapíše navrhovatel nebo zapisovatel v detailu hlasování (blok <b>Zapsat hlas za člena</b>): vybere člena (u každého vidí, jestli už hlasoval), jak hlasoval a volby u bodů. Člen dostane potvrzení e-mailem a do termínu může hlas sám změnit; v záznamu PDF je takový hlas označený hvězdičkou.</li>
+<li>Během hlasování může navrhovatel nebo zapisovatel: <b>Připomenout nehlasujícím</b>, <b>Stáhnout bod</b> (s důvodem), <b>Uzavřít dřív</b>, <b>Zrušit</b> jednání (s důvodem).</li>
+</ol>
+<p class="mala">Spravovat jednání (upravit, otevřít, podklady, uzavřít) smí jeho navrhovatel, zapisovatel, stálý zapisovatel (VV = zapisovatel) a Správce. Ostatní členové hlasují a píšou připomínky.</p>
+<figure class="snimek"><a href="assets/navody/vv-seznam.jpg" target="_blank" rel="noopener"><img src="assets/navody/vv-seznam.jpg" alt="Seznam jednání VV se záložkami Otevřené, Připravované, Historie a tlačítkem Nové jednání" loading="lazy"></a><figcaption>Jednání VV – Otevřené, Připravované (koncepty) a Historie; u jednání navrhovatel a zapisovatel.</figcaption></figure>
+
+<h3 id="vv-zasedani">Zasedání a historie</h3>
+<ul>
+<li>U <b>zasedání</b> se ve Spojce nehlasuje: připravíte podklady a body, otevřete (členové dostanou e-mail s podklady) a po schůzi zapisovatel vyplní <b>počet přítomných</b> podle prezence (bez něj výsledek uložit nejde), u každého bodu <b>Pro / Proti / Zdržel se</b> a <b>Uložit výsledek a uzavřít</b>. Usnesení je přijato <b>nadpoloviční většinou přítomných</b> (6 přítomných → potřeba 4). Zasedání je usnášeníschopné, je-li přítomna nadpoloviční většina všech členů VV – když není, Spojka upozorní, ale zápis nezablokuje. K uzavřenému zasedání jde ještě nahrát zápis (soubor s „Zápis“ v názvu).</li>
+<li><b>Historie</b>: uzavřená a zrušená jednání s filtrem roku a hledáním. V detailu výsledek po bodech, <b>Kdo jak hlasoval</b>, připomínky a Záznam o hlasování (PDF).</li>
+</ul>
+<figure class="snimek"><a href="assets/navody/vv-zasedani.jpg" target="_blank" rel="noopener"><img src="assets/navody/vv-zasedani.jpg" alt="Uzavřené zasedání VV: přítomno 6 z 9 členů, pravidlo nadpoloviční většiny přítomných a u bodů Přijato: 4 Pro z 6 přítomných, potřeba 4" loading="lazy"></a><figcaption>Uzavřené zasedání – počet přítomných, pravidlo a výsledek u každého bodu.</figcaption></figure>
+<figure class="snimek"><a href="assets/navody/vv-historie.jpg" target="_blank" rel="noopener"><img src="assets/navody/vv-historie.jpg" alt="Uzavřené hlasování: výsledky bodů přijato a nepřijato, tabulka Kdo jak hlasoval a připomínky" loading="lazy"></a><figcaption>Uzavřené hlasování – výsledek po bodech, kdo jak hlasoval a záznam v PDF.</figcaption></figure>
+
+
+<h2 id="okres">Pro okres</h2>
+<p>Navigace je rozdělená do skupin (Přehled, Sbory, Akce, Web, Majetek, Správa). Vidíte jen to, k čemu máte roli. Co čeká na vyřízení, je na <b>Přehledu</b>, v odznacích u položek a ve zvonku.</p>
+<figure class="snimek"><a href="assets/navody/okres-prehled.jpg" target="_blank" rel="noopener"><img src="assets/navody/okres-prehled.jpg" alt="Přehled okresu se seznamem věcí k vyřízení a odznaky v navigaci" loading="lazy"></a><figcaption>Přehled okresu – K vyřízení podle vašich rolí; kliknutím přejdete rovnou na obrazovku. Čísla v navigaci a zvonek ukazují totéž.</figcaption></figure>
+
+
+<h3 id="ok-zadosti">Žádosti sborů (role Akce)</h3>
+<ol>
+<li><b class="cesta">Sbory → Žádosti</b>, záložka Ke schválení. V detailu vidíte souběhy s jinými akcemi ve stejné dny a přílohy.</li>
+<li><b>Schválit</b> – akce se zapíše do kalendáře a na web (u soutěže vznikne soutěž, kterou spravuje sbor). <b>Vrátit k doplnění</b> nebo <b>Zamítnout</b> vždy s poznámkou pro sbor.</li>
+<li>Vybavení k akci neschvalujete – po schválení akce ho dostane k potvrzení role Majetek.</li>
+</ol>
+<figure class="snimek"><a href="assets/navody/okres-zadost.jpg" target="_blank" rel="noopener"><img src="assets/navody/okres-zadost.jpg" alt="Detail žádosti sboru: údaje, příloha, souběh ve stejné dny a vybavení" loading="lazy"></a><figcaption>Detail žádosti – údaje a přílohy, vpravo souběh s jinými akcemi; vybavení tu jen vidíte.</figcaption></figure>
+<div class="dal"><b>Co bude dál</b><ul><li>Po schválení: akce je v kalendáři a na webu, sbor dostal e-mail; u soutěže vznikla sborová soutěž (spravuje ji sbor, vy ji vidíte v Soutěžích).</li><li>Vybavení k akci dostane k potvrzení role Majetek (e-mail).</li><li>Vrácenou žádost sbor doplní a podá znovu – objeví se zase Ke schválení.</li></ul></div>
+
+
+<h3 id="ok-kalendar">Kalendář (role Termíny)</h3>
+<ul>
+<li><b class="cesta">Akce → Kalendář</b>: akce okresu a termíny (uzávěrky, jednání). U každé zvolíte, pro koho je (veřejnost, všechny sbory, sbory s MH, okrsek, jen okres) a kdy připomenout.</li>
+<li>Vše se propisuje do Google Kalendáře okresu a na web; neveřejné jen do portálu sborů.</li>
+<li>Kdo akci pořádá nebo termín vyhlašuje (VV, Kancelář OSH PZ, odborná rada…), se předvyplní podle <b class="cesta">Správa → Nastavení</b> – kdo zapisuje hlavně za kancelář, nastaví si tam Kancelář OSH PZ.</li>
+</ul>
+
+<h3 id="ok-dokumenty">Dokumenty (role Dokumenty)</h3>
+<ol>
+<li>Soubor nahrajte na Disk do složky orgánu (Orgány OSH PZ → VV, OKRR, OORM…) s názvem <b>ZKRATKA RRRRMMDD Název</b>, např. <i>VV 20261015 Zápis z jednání</i>.</li>
+<li>Do 15 minut se objeví v <b class="cesta">Web → Dokumenty</b> ke schválení (nebo klikněte Zkontrolovat Disk).</li>
+<li>Zkontrolujte název, orgán, datum a <b>Pro koho</b>, pak <b>Zveřejnit</b>. Chybný název <b>Vrátit k opravě</b>. Zveřejněný dokument jde z webu zase stáhnout.</li>
+</ol>
+<figure class="snimek"><a href="assets/navody/okres-dokumenty.jpg" target="_blank" rel="noopener"><img src="assets/navody/okres-dokumenty.jpg" alt="Dokumenty a zápisy ke schválení s nápovědou, jak soubor pojmenovat" loading="lazy"></a><figcaption>Dokumenty – soubory z Disku ke schválení; pod seznamem nápověda k pojmenování.</figcaption></figure>
+<div class="dal"><b>Co bude dál</b><ul><li>Zveřejněný dokument je na webu (u veřejného) nebo v portálu sborů podle Pro koho; sdílí se sám.</li><li>Vrácený dokument: přejmenujte soubor na Disku – vrátí se ke schválení.</li></ul></div>
+
+
+<h3 id="ok-prispevky">Příspěvky na web (role Příspěvky)</h3>
+<ul>
+<li><b class="cesta">Web → Příspěvky → Nový příspěvek</b>: titulek, text (tučně, odkazy, odrážky), fotky (zmenší se samy, bez polohy z GPS), přílohy a odkazy na dokumenty. Náhled ukáže, jak bude vypadat na webu.</li>
+<li>Role <b>navrhnout</b> pošle příspěvek ke schválení; role <b>zveřejnit</b> ho zveřejní, vrátí k úpravě s poznámkou, nebo zruší zveřejnění.</li>
+<li>Příspěvek jde poslat i <b>e-mailem</b> na adresu příspěvků okresu (text, fotky, přílohy) – jen z e-mailu člověka s rolí Příspěvky.</li>
+</ul>
+<figure class="snimek"><a href="assets/navody/okres-prispevky.jpg" target="_blank" rel="noopener"><img src="assets/navody/okres-prispevky.jpg" alt="Příspěvky na web se záložkami Koncepty, Ke schválení, Zveřejněné" loading="lazy"></a><figcaption>Příspěvky – záložky podle stavu, nahoře Nový příspěvek; popis adresy pro příspěvky e-mailem.</figcaption></figure>
+<div class="dal"><b>Co bude dál</b><ul><li>Navrhovatel dostane e-mail, když jeho příspěvek zveřejníte nebo vrátíte s poznámkou.</li><li>Zveřejněný příspěvek je hned na webu v Aktualitách (nebo v portálu sborů).</li></ul></div>
+
+
+<h3 id="ok-sbory">Změny a kontakty sborů (role Sbory)</h3>
+<ul>
+<li><b class="cesta">Sbory → Změny sborů</b>: návrhy sborů proti současnému stavu. <b>Schválit a provést</b> – lidé se přidají do skupiny sboru a do rozesílek, údaje se zapíšou. Nebo zamítnout s důvodem.</li>
+<li><b class="cesta">Sbory → Kontakty sborů</b>: kdo je kdo ve všech sborech, hledání a filtr funkce a okrsku, tlačítko pro zkopírování e-mailů.</li>
+</ul>
+<figure class="snimek"><a href="assets/navody/okres-zmeny.jpg" target="_blank" rel="noopener"><img src="assets/navody/okres-zmeny.jpg" alt="Detail změny sboru: navržené změny proti současným lidem sboru" loading="lazy"></a><figcaption>Změna sboru – co sbor navrhuje (přidat člověka, změnit údaj) a pod tím současný stav.</figcaption></figure>
+<div class="dal"><b>Co bude dál</b><ul><li>Schválení provede změny ve skupině sboru, rozesílkách podle funkcí a v listech Sbory – sbor dostane e-mail s výsledkem.</li></ul></div>
+
+
+<h3 id="ok-prihlasky">Přihlášky a přestupy (role Přihlášky)</h3>
+<ul>
+<li><b class="cesta">Sbory → Přihlášky členů</b>: přihlášky předané sbory ke kontrole (sken, fotka, údaje). Schválit, vrátit nebo zamítnout s důvodem. Po zápisu do evidencesdh.cz klikněte na <b>Zapsáno v evidenci</b> a potvrďte den zápisu (= vznik členství) – <b>evidenční číslo se neopisuje</b>. Nový člen dostane e-mail o vzniku členství, sbor e-mail s nabídkou přidat ho do seznamu lidí sboru. Export CSV slouží jen pro ruční přepis. Odvody sborů: klikněte na sbor → <b>Odvod přijat</b> (krok Ověřit platbu = sbor platbu označil).</li>
+<li><b class="cesta">Sbory → Přestupy</b>: přestupy se souhlasem obou sborů – provést s datem (zapsáno v evidenci) nebo zamítnout. Předvyplněný přestupní lístek jde stáhnout v PDF. Přijímající sbor dostane e-mail a člena si do svého seznamu lidí přidá sám.</li>
+<li>Seznamy lidí sborů okres <b>nevidí</b> – podle rozhodnutí SH ČMS (25. 11. 2026) si každý sbor vede svůj a odpovídá za něj. Okres vidí jen soupisky a účastníky školení, které mu sbor pošle, včetně vztahu ke sboru (člen sboru / SDH X / nečlen / zadáno ručně).</li>
+</ul>
+<figure class="snimek"><a href="assets/navody/okres-prihlasky.jpg" target="_blank" rel="noopener"><img src="assets/navody/okres-prihlasky.jpg" alt="Přihlášky členů u okresu: záložky Ke kontrole, K zápisu do evidence, U sborů, Zapsané, Odvody" loading="lazy"></a><figcaption>Přihlášky členů – záložky podle toho, co je potřeba udělat; detail otevřete kliknutím na uchazeče.</figcaption></figure>
+<div class="dal"><b>Co bude dál</b><ul><li>Schválenou přihlášku přepište do evidencesdh.cz (Export pro evidenci pomůže) a klikněte na Zapsáno v evidenci – sbor i nový člen dostanou e-mail.</li><li>Vrácenou přihlášku sbor opraví a předá znovu.</li></ul></div>
+
+
+<h3 id="ok-souteze">Soutěže (role Soutěže)</h3>
+<ol>
+<li><b class="cesta">Akce → Soutěže</b>: seznam s filtry; <b>Čeká na mě</b> ukáže soutěže, kde je na řadě okres. Štítek říká další krok.</li>
+<li><b>Nová soutěž</b> (nebo ze schválené žádosti sboru): druh, kategorie, uzávěrka, hlavní rozhodčí, organizační zabezpečení → <b>Vytvořit PDF</b>.</li>
+<li><b>Otevřít přihlášky sborům</b> → po uzávěrce <b>Uzavřít přihlášky</b> → los startovního pořadí (záložka Družstva; u uzlové štafety rozpis ke stojanům, u Plamenu harmonogram).</li>
+<li>V den soutěže <b>Zahájit závod</b> – odkazy a QR pro rozhodčí se ukážou jen jednou (ztracené nahradí Nové odkazy pro rozhodčí).</li>
+<li>Hlavní rozhodčí výsledky ověří v panelu, vy je v záložce Výsledky zkontrolujete a <b>Zveřejníte</b> (web a PDF). Poháry a ročník Plamenu v záložce Poháry, ligy a Plamen.</li>
+</ol>
+<figure class="snimek"><a href="assets/navody/okres-souteze.jpg" target="_blank" rel="noopener"><img src="assets/navody/okres-souteze.jpg" alt="Seznam soutěží okresu s filtry a štítkem dalšího kroku" loading="lazy"></a><figcaption>Soutěže okresu – filtry (i Stav, Pohár a Čeká na mě), štítek vpravo říká další krok.</figcaption></figure>
+<figure class="snimek"><a href="assets/navody/okres-soutez.jpg" target="_blank" rel="noopener"><img src="assets/navody/okres-soutez.jpg" alt="Detail soutěže okresu: průběh, hlavní akce a záložky Přehled, Družstva, Výsledky" loading="lazy"></a><figcaption>Detail soutěže – pruh průběhu, hlavní tlačítko podle stavu a záložky; výsledky po kategoriích.</figcaption></figure>
+<div class="dal"><b>Co bude dál</b><ul><li>Otevřením přihlášek se soutěž objeví sborům v portálu a na webu (s PDF organizačního zabezpečení).</li><li>Po zveřejnění jsou výsledky na webu, sbory dostanou upozornění a výsledky se započítají do poháru.</li></ul></div>
+
+
+<h3 id="ok-skoleni">Školení a kvalifikace (role Školení)</h3>
+<ol>
+<li><b class="cesta">Školení → Školení</b> → <b>Vypsat školení</b>: název, druh (kurz, obnova kvalifikace, seminář, zkouška odborností MH), kvalifikace (zaškrtnout – u společného kurzu vedoucích mládeže <b>III. i II. stupeň</b>, u zkoušky odbornosti; přihlášený pak vybere svou a u kurzu i nová / obnova), termín, uzávěrka, místo, kapacita, poplatek, lektor, kdo školení uvidí, odkaz na materiály. Uloží se jako koncept. U školení pro veřejnost zaškrtněte <b>Přihlášky i z webu</b>, když na něj půjdou i lidé bez přístupu do portálu sboru.</li>
+<li><b>Otevřít přihlášky</b> – školení se objeví v kalendáři, na webu (je-li pro veřejnost) a sborům v portálu. Po uzávěrce <b>Uzavřít přihlášky</b> a stáhnout <b>Prezenční listinu (PDF)</b>. Přihlášky z webu jsou u účastníků označené „z webu“ s e-mailem a telefonem; přijde vám o každé e-mail. Kdo napíše, že nepřijde, toho u účastníka <b>Odhlásit</b>.</li>
+<li><b>Test na školení</b> (kvalifikace s testem, např. vedoucí mládeže III. stupně): v detailu školení <b>Spustit test – QR kód</b> (jde už předem, třeba kvůli tisku) a QR ukažte kandidátům (projektor, vytištěný). Test jde otevřít hned (i před školením) a platí do konce dne školení. <b>Poslat osobní odkazy</b> pod QR rozešle každému účastníkovi e-mail s jeho vlastním odkazem a QR kódem – adresy se předvyplní z přihlášky (web, import formuláře) nebo z Kontaktů sborů, chybějící doplňte; kdo adresu nemá, nic nedostane. Odkaz je vidět jen po vytvoření – po obnovení stránky ho znovu nezobrazíte, proto QR hned uložte nebo vytiskněte a netlačte „Nový QR kód“ (starý přestane platit). Kandidát ho načte telefonem, vybere své jméno (s osobním odkazem z e-mailu nevybírá), ověří se datem narození a píše test. Když nesplní, hned zkouší znovu s jinými otázkami. U účastníků vidíte „test splněn (2. pokus, 6 chyb)“, nad seznamem souhrn: kolik je přihlášeno, kolik test splnilo, kolik zatím nesplnilo a kolik ho ještě nepsalo (po vyhodnocení kolik absolvovalo, neuspělo a nepřišlo). Kliknutím na číslo uvidíte jen tyto lidi (např. kdo test ještě nepsal); zpět <b>Zobrazit všechny</b> nebo kliknutím na „přihlášeno celkem“. <b>Připomenout test e-mailem</b> pošle těm, kdo test ještě nezačali psát, znovu jejich osobní odkaz (bez QR) – funguje i po obnovení stránky; kdo nemá e-mail, je vypsaný vedle tlačítka. Jen některým (třeba nově přihlášeným) ji pošlete přes <b>Vybrat, komu poslat</b>: <b>Zrušit výběr</b> a zaškrtněte jen ty, komu má přijít. Po testu <b>Ukončit test</b>. Jestli se kandidáti mají učit přímo otázky testu, rozhodne odborná rada: v tabulce, list Druhy kvalifikací, sloupec <b>Test – veřejné otázky</b> = ANO (celá sada pak je na webu se správnými odpověďmi a test losuje z ní).</li>
+<li>Po začátku školení (filtr <b>K vyhodnocení</b>) u každého účastníka výsledek a číslo osvědčení (splněný test předvyplní Absolvoval, ústní zkoušku hodnotíte vy; stupeň a nová / obnova jdou ještě opravit) → <b>Uložit výsledky</b> průběžně, nakonec <b>Vyhodnotit a zapsat kvalifikace</b>.</li>
+<li><b class="cesta">Školení → Kvalifikace</b>: všechny kvalifikace s filtry (Končí platnost, Propadlé…). <b>Zapsat kvalifikaci</b> ručně pro kurz jinde nebo starší osvědčení; kliknutím na řádek ji upravíte (platí do, číslo, poznámka) nebo <b>Ukončíte</b>. Druhy kvalifikací a jejich platnost jsou v tabulce, list Druhy kvalifikací.</li>
+</ol>
+<figure class="snimek"><a href="assets/navody/okres-skoleni.jpg" target="_blank" rel="noopener"><img src="assets/navody/okres-skoleni.jpg" alt="Seznam školení okresu s filtry Nadcházející, K vyhodnocení, Proběhlá" loading="lazy"></a><figcaption>Školení – filtry podle toho, co je potřeba udělat; počet přihlášených ze sborů.</figcaption></figure>
+<figure class="snimek"><a href="assets/navody/okres-skoleni-vysledky.jpg" target="_blank" rel="noopener"><img src="assets/navody/okres-skoleni-vysledky.jpg" alt="Detail zkoušky odborností: u každého účastníka odbornost, výsledek a číslo osvědčení" loading="lazy"></a><figcaption>Výsledky po školení – u zkoušky i odbornost, kterou dítě skládalo.</figcaption></figure>
+<figure class="snimek"><a href="assets/navody/okres-skoleni-test.jpg" target="_blank" rel="noopener"><img src="assets/navody/okres-skoleni-test.jpg" alt="Detail školení s blokem Test na školení: QR kód pro kandidáty, odkaz a tlačítka Nový QR kód a Ukončit test" loading="lazy"></a><figcaption>Test na školení – QR kód pro kandidáty a u účastníků stav testu.</figcaption></figure>
+<figure class="snimek"><a href="assets/navody/test-otazky.jpg" target="_blank" rel="noopener"><img src="assets/navody/test-otazky.jpg" alt="Test na telefonu kandidáta: otázky s volbou odpovědi a počet zodpovězených" loading="lazy"></a><figcaption>Test na telefonu kandidáta. Po odevzdání vidí výsledek a otázky s chybou (bez správných odpovědí) a může zkusit znovu.</figcaption></figure>
+<figure class="snimek"><a href="assets/navody/okres-kvalifikace.jpg" target="_blank" rel="noopener"><img src="assets/navody/okres-kvalifikace.jpg" alt="Kvalifikace okresu s filtry platnosti, hledáním a tlačítky Upravit a Ukončit" loading="lazy"></a><figcaption>Kvalifikace – štítek platnosti, ruční zápis a úpravy.</figcaption></figure>
+<div class="dal"><b>Co bude dál</b><ul><li>Vyhodnocením sbory dostanou e-mail s výsledky; u obnovy se dosavadní kvalifikace ukončí a zapíše nová.</li><li>Sbory dostávají upozornění 90 a 30 dní před koncem platnosti (Nastavení SKOLENI_UPOZORNIT_DNY).</li></ul></div>
+
+
+<h3 id="ok-majetek">Majetek a vybavení (role Majetek)</h3>
+<ul>
+<li><b class="cesta">Majetek</b>: části Přehled, Majetek, Výpůjčky, Osoby a Číselníky v podnabídce. Evidence majetku (stejná data jako dosavadní Evidence majetku) se záložkami Aktivní / Nabízené sborům / Vyřazené, fotky, poškození, osoby.</li>
+<li><b>Nabídka sborům</b>: v detailu věci zapnete, že ji sbory vidí a můžou si ji půjčit.</li>
+<li><b class="cesta">Výpůjčky → Rezervace sborů</b> (první záložka, když něco čeká): klikněte na rezervaci – <b>Potvrdit</b> (aplikace zkontroluje, že je věc volná) nebo <b>Zamítnout</b> s důvodem. Sbor dostane e-mail. Vybavení k akci jde potvrdit až po schválení akce.</li>
+<li>Při předání <b>Vydat</b> (zapíše výpůjčku) a <b>Předávací protokol</b> vytiskněte ve dvou výtiscích; při vrácení <b>Potvrdit vrácení</b> a Protokol o vrácení.</li>
+<li>Výpůjčky po termínu vrácení jsou na Přehledu a chodí ráno e-mailem.</li>
+</ul>
+<figure class="snimek"><a href="assets/navody/okres-rezervace.jpg" target="_blank" rel="noopener"><img src="assets/navody/okres-rezervace.jpg" alt="Rezervace sborů s tlačítky Potvrdit a Zamítnout" loading="lazy"></a><figcaption>Výpůjčky → Rezervace sborů – věci čekající na potvrzení jsou nahoře; u vybavení akce je vidět název akce, u zápůjčky bez akce účel.</figcaption></figure>
+<div class="dal"><b>Co bude dál</b><ul><li>Potvrzená věc čeká na předání: při převzetí klikněte u rezervace Vydat (zapíše výpůjčku) a vytiskněte předávací protokol.</li><li>Při vrácení Potvrdit vrácení (stav věci) a protokol o vrácení; věc je zase k dispozici.</li></ul></div>
+
+
+<h3 id="ok-sprava">Správce</h3>
+<ul>
+<li>Správce smí vše výše. Lidi a role okresu přidává v tabulce OSH data, list <b>Uživatelé</b> (sloupce rolí, Aktivní = NE odhlásí hned). Členům VV dejte ve sloupci <b>VV</b> ANO, stálému zapisovateli (kancelář) <b>zapisovatel</b>; Správce jednání VV vidí a spravuje, hlasuje jen s VV = ANO.</li>
+<li><b class="cesta">Správa → Záznam změn</b>: kdo co kdy změnil v aplikaci i ručně v tabulce.</li>
+</ul>
+
+<p class="mala" style="margin-top:48px;">Něco nefunguje nebo chybí návod? Napište na <a href="mailto:spravci@oshpz.cz">spravci@oshpz.cz</a> – co jste dělali, na jaké obrazovce a ideálně snímek obrazovky.</p>
+</div>
+</body>
+</html>

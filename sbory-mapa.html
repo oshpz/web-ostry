@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow"><!-- vkládá nasadit.sh do přepnutí na oshpz.cz -->
+<!-- jen světlý vzhled – zákaz automatického ztmavení prohlížečem (tmavý režim některých telefonů jinak přebarví logo a barvy) -->
+<meta name="color-scheme" content="only light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://tile.openstreetmap.org; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<title>Mapa sborů OSH Praha-západ</title>
+<link rel="stylesheet" href="assets/lib/leaflet.css"><!-- Leaflet 1.9.4 uložený u nás -->
+<script src="assets/lib/leaflet.js"></script>
+<style>
+  html,body{ margin:0; height:100%; font-family:Archivo, Arial, sans-serif; }
+  #map{ position:absolute; inset:0; }
+  #search{
+    position:absolute; z-index:1000; top:12px; left:12px; right:12px; max-width:360px;
+    background:#f3f2ee; border:2px solid #202e45; padding:10px 12px; font-size:14px;
+    box-sizing:border-box;
+  }
+  .leaflet-popup-content{ font-size:13.5px; line-height:1.5; min-width:200px; }
+  .leaflet-popup-content b{ display:block; font-size:14.5px; margin-bottom:4px; }
+  .leaflet-popup-content-wrapper{ border-radius:0; }
+</style>
+</head>
+<body>
+<div id="map"></div>
+<script src="sbory-mapa.js"></script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /Aplikace%20OSH.dc.html
+Disallow: /zavod.html
+Disallow: /test.html
+
+Sitemap: https://novy.oshpz.cz/sitemap.xml
